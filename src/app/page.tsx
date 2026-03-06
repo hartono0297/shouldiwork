@@ -58,7 +58,7 @@ export default function Home() {
   };
 
   const handleShare = () => {
-    const text = typeof window !== "undefined" ? encodeURIComponent(`The AI overlord said ${verdict}! "${roast}"\n\nFind out if you should work today: ${window.location.origin}`) : "";
+    const text = typeof window !== "undefined" ? encodeURIComponent(`The AI overlord said ${verdict}! "${roast}"\n\nFind out if you should work now: ${window.location.origin}`) : "";
     window.open(`https://twitter.com/intent/tweet?text=${text}`, "_blank");
   };
 
@@ -69,7 +69,7 @@ export default function Home() {
         <div className="flex flex-col items-center gap-12 max-w-2xl animate-in fade-in zoom-in duration-700">
           <div className="space-y-4 text-center">
             <h1 className="text-5xl md:text-7xl font-display font-bold tracking-tighter text-gradient pb-2">
-              Should I Work?
+              Should I Work Now?
             </h1>
             <p className="text-xl text-zinc-400 font-light">
               The zero-budget judge for your questionable work ethic.
@@ -96,7 +96,10 @@ export default function Home() {
 
       {appState === "result" && (
         <div className="flex flex-col items-center gap-8 max-w-3xl animate-in slide-in-from-bottom-8 fade-in duration-700 w-full">
-          <div className="w-full relative">
+          <div className="w-full relative space-y-4">
+            <h3 className="text-xl md:text-2xl font-display font-medium text-zinc-400 uppercase tracking-widest">
+              Should I Work Now?
+            </h3>
             <h2
               className={`text-8xl md:text-[10rem] font-display font-black tracking-tighter uppercase leading-none drop-shadow-2xl ${verdict === "YES" ? "text-yes" : "text-no"
                 }`}

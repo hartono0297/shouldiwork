@@ -13,8 +13,8 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Should I Work?",
-  description: "The Zero-Budget Sarcastic Judge. Ask your overlord if you should work today.",
+  title: "Should I Work Now?",
+  description: "The Zero-Budget Sarcastic Judge. Ask your overlord if you should work now.",
 };
 
 export default function RootLayout({

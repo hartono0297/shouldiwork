@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { GoogleGenAI } from "@google/genai";
 
-const SYSTEM_PROMPT = `You are a brutally honest, highly sarcastic AI career counselor. A user is asking if they should work today.
+const SYSTEM_PROMPT = `You are a brutally honest, highly sarcastic AI career counselor. A user is asking if they should work now.
 1. Give a binary answer: YES or NO.
 2. Provide a 1-sentence roast.
 3. If YES: Insult their financial state or lack of ambition.
@@ -21,7 +21,7 @@ export async function POST() {
         // Using maxOutputTokens: 100 to keep it extremely fast and cheap
         const response = await ai.models.generateContent({
             model: "gemini-2.5-flash", // using 2.5-flash as the latest free fast model equivalent to 3 flash
-            contents: "Should I work today?",
+            contents: "Should I work now?",
             config: {
                 systemInstruction: SYSTEM_PROMPT,
                 responseMimeType: "application/json",
